@@ -5,6 +5,7 @@
 
 app.listen(8887,()=>{
    console.log('server started')
+   console.log('server is running smoothly')
 });
 
 app.use(express.static('public'));
